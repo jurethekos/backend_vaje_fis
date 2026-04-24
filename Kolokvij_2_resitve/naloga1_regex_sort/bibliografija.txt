@@ -1,0 +1,6 @@
+Novak, A. (2022). RabbitMQ pri porazdeljenih sistemih. FIS zalozba.
+Zupan, M. (2018). Uvod v regularne izraze. Univerzitetni prirocnik.
+Kralj, T. (2024). Napredni socket primeri v Pythonu. Fakultetna zbirka.
+Horvat, N. (2019). Casovne baze podatkov. Inzenirski zvezek.
+Bizjak, P. (2021). Pregled dela z InfluxDB. Laboratorijski zapiski.
+Pirc, S. (2017). Osnove omrezne komunikacije. Studentska knjiznica.
